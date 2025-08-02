@@ -1,0 +1,187 @@
+{
+  "id": "text-reveal-001",
+  "name": "Dynamic Text Reveal",
+  "description": "A trendy text reveal template with beat-synced animations, commonly used for motivational quotes or announcements",
+  "duration": 15,
+  "aspectRatio": "9:16",
+  "scenes": [
+    {
+      "id": "scene-1",
+      "startTime": 0,
+      "duration": 5,
+      "type": "animated",
+      "elements": [
+        {
+          "id": "bg-gradient",
+          "type": "shape",
+          "startTime": 0,
+          "duration": 5,
+          "position": { "x": 0, "y": 0, "width": 100, "height": 100 },
+          "style": {
+            "backgroundColor": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
+            "opacity": 1
+          }
+        },
+        {
+          "id": "text-1",
+          "type": "text",
+          "startTime": 0.5,
+          "duration": 4,
+          "position": { "x": 50, "y": 40, "width": 80 },
+          "animation": {
+            "type": "scale",
+            "duration": 0.5,
+            "easing": "ease-out",
+            "properties": { "from": 0, "to": 1 }
+          },
+          "style": {
+            "fontSize": 48,
+            "fontFamily": "Arial Black",
+            "color": "#FFFFFF",
+            "shadow": { "x": 2, "y": 2, "blur": 4, "color": "rgba(0,0,0,0.3)" }
+          },
+          "placeholder": "YOUR TEXT HERE"
+        }
+      ],
+      "transitions": {
+        "type": "fade",
+        "duration": 0.3
+      }
+    },
+    {
+      "id": "scene-2",
+      "startTime": 5,
+      "duration": 5,
+      "type": "animated",
+      "elements": [
+        {
+          "id": "bg-gradient-2",
+          "type": "shape",
+          "startTime": 0,
+          "duration": 5,
+          "position": { "x": 0, "y": 0, "width": 100, "height": 100 },
+          "style": {
+            "backgroundColor": "linear-gradient(135deg, #f093fb 0%, #f5576c 100%)",
+            "opacity": 1
+          }
+        },
+        {
+          "id": "text-2",
+          "type": "text",
+          "startTime": 0.2,
+          "duration": 4.5,
+          "position": { "x": 50, "y": 50, "width": 90 },
+          "animation": {
+            "type": "slide",
+            "duration": 0.4,
+            "easing": "ease-out",
+            "properties": { "direction": "up", "distance": 20 }
+          },
+          "style": {
+            "fontSize": 36,
+            "fontFamily": "Arial",
+            "color": "#FFFFFF"
+          },
+          "placeholder": "SECOND MESSAGE"
+        },
+        {
+          "id": "emoji",
+          "type": "text",
+          "startTime": 1,
+          "duration": 3.5,
+          "position": { "x": 50, "y": 65 },
+          "animation": {
+            "type": "bounce",
+            "duration": 0.6,
+            "easing": "ease-out"
+          },
+          "style": {
+            "fontSize": 64
+          },
+          "placeholder": "🔥"
+        }
+      ],
+      "transitions": {
+        "type": "slide",
+        "duration": 0.5,
+        "direction": "left"
+      }
+    },
+    {
+      "id": "scene-3",
+      "startTime": 10,
+      "duration": 5,
+      "type": "animated",
+      "elements": [
+        {
+          "id": "bg-gradient-3",
+          "type": "shape",
+          "startTime": 0,
+          "duration": 5,
+          "position": { "x": 0, "y": 0, "width": 100, "height": 100 },
+          "style": {
+            "backgroundColor": "linear-gradient(135deg, #fa709a 0%, #fee140 100%)",
+            "opacity": 1
+          }
+        },
+        {
+          "id": "cta-box",
+          "type": "shape",
+          "startTime": 0.5,
+          "duration": 4,
+          "position": { "x": 50, "y": 50, "width": 70, "height": 20 },
+          "animation": {
+            "type": "scale",
+            "duration": 0.3,
+            "easing": "ease-out",
+            "properties": { "from": 0.8, "to": 1 }
+          },
+          "style": {
+            "backgroundColor": "#FFFFFF",
+            "borderRadius": 25,
+            "shadow": { "x": 0, "y": 4, "blur": 8, "color": "rgba(0,0,0,0.2)" }
+          }
+        },
+        {
+          "id": "cta-text",
+          "type": "text",
+          "startTime": 0.8,
+          "duration": 3.7,
+          "position": { "x": 50, "y": 50 },
+          "animation": {
+            "type": "fade-in",
+            "duration": 0.5
+          },
+          "style": {
+            "fontSize": 28,
+            "fontFamily": "Arial Bold",
+            "color": "#333333"
+          },
+          "placeholder": "CALL TO ACTION"
+        }
+      ]
+    }
+  ],
+  "audio": {
+    "syncPoints": [
+      { "time": 0.5, "type": "beat", "intensity": 0.8 },
+      { "time": 1.0, "type": "beat", "intensity": 0.6 },
+      { "time": 1.5, "type": "beat", "intensity": 0.6 },
+      { "time": 2.0, "type": "beat", "intensity": 0.8 },
+      { "time": 5.0, "type": "drop", "intensity": 1.0 },
+      { "time": 5.5, "type": "beat", "intensity": 0.7 },
+      { "time": 6.0, "type": "beat", "intensity": 0.7 },
+      { "time": 10.0, "type": "drop", "intensity": 0.9 }
+    ],
+    "beatInterval": 0.5
+  },
+  "globalEffects": [
+    {
+      "type": "vignette",
+      "intensity": 0.3,
+      "properties": {
+        "radius": 0.8
+      }
+    }
+  ]
+}
